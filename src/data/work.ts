@@ -40,7 +40,7 @@ export const work: CaseStudy[] = [
     title: 'Engineering OS',
     line: 'A Claude Code plugin that makes an AI coding agent work like an engineering team, and stops it from calling work done without proof.',
     colour: 'code',
-    role: 'Solo project: design, code, tests, CI',
+    role: 'Solo project, built with Claude Code',
     when: 'October 2026 to now',
     stack: ['JavaScript (Node.js)', 'Shell', 'Claude Code hooks', 'GitHub Actions'],
     links: [{ label: 'Source on GitHub', href: 'https://github.com/shxamill/engineers' }],
@@ -187,41 +187,36 @@ export const work: CaseStudy[] = [
   },
   {
     slug: 'mern-apps',
-    title: 'Food delivery app and hackathon task manager',
-    line: 'Two MERN-stack builds: a full ordering platform with payments, and an AI task manager that reached the top 10 at a national IBM hackathon.',
+    title: 'Hackathon task manager and food delivery API',
+    line: 'An AI task manager that reached the top 10 at a national IBM hackathon, and a course backend I secured and tested.',
     colour: 'code',
-    role: 'Full-stack developer; one of four in the hackathon team',
-    when: 'December 2024 to March 2025',
-    stack: ['MongoDB', 'Express', 'React', 'Node.js', 'Vite', 'JWT', 'Stripe'],
-    links: [{ label: 'Food delivery source on GitHub', href: 'https://github.com/shxamill/food_del' }],
+    role: 'One of four in the hackathon team; solo on the API work',
+    when: 'December 2024 to December 2026',
+    stack: ['MongoDB', 'Express', 'React', 'Node.js', 'JWT', 'Stripe', 'GitHub Actions'],
+    links: [{ label: 'Food delivery API on GitHub', href: 'https://github.com/shxamill/food_del' }],
     evidence: [
       { value: 'Top 10', label: 'of 30 teams at IBM ICE Day' },
       { value: '24 h', label: 'to a working prototype' },
-      { value: '3 apps', label: 'customer site, admin panel, API' },
+      { value: '22/22', label: 'API tests passing' },
     ],
     sections: [
-      {
-        heading: 'Food delivery platform',
-        paragraphs: [
-          'Three apps share one MongoDB database: a React customer site for browsing and ordering, a React admin panel for the menu and order status, and an Express API between them.',
-        ],
-        points: [
-          'Accounts with hashed passwords and JWT authentication on cart and order routes.',
-          'Menu management with image uploads, carts per user, and order tracking with status updates.',
-          'Online payment through Stripe Checkout, with a verification step, plus cash on delivery.',
-        ],
-      },
-      {
-        heading: 'An honest note about the repository',
-        paragraphs: [
-          'The backend is complete on GitHub, but the page and component folders of the two React apps are missing from the repository. The README says so, and CI checks the backend and skips the incomplete front ends instead of pretending they build.',
-        ],
-      },
       {
         heading: 'AI task manager at IBM ICE Day',
         paragraphs: [
           'At IBM’s national ICE Day hackathon, our team of four BCA students competed against 30 teams from colleges across India, most of them final-year B.Tech students. In 24 hours we built a task manager for colleges with task tracking, categories, priorities and an AI chatbot that answers questions about your tasks.',
           'We made the top 10, and ours was one of the few projects that ended the day with a fully working build. The same event also earned me a bronze medal in the report-making competition.',
+        ],
+      },
+      {
+        heading: 'Food delivery API',
+        paragraphs: [
+          'I learned the MERN stack by following GreatStack’s “Tomato” food delivery course. The app itself is the course’s, so I don’t present it as my own design. What I did afterwards was go back to the backend and fix what the course leaves open.',
+        ],
+        points: [
+          'Anyone could edit the menu or change an order’s status. Those routes now need a valid token and the admin role.',
+          'Order totals came from the browser. The server now recalculates them from the menu.',
+          'An order could be marked paid by calling one route. Now Stripe has to confirm the payment first.',
+          'There were no tests. There are now 22, and they run on every push.',
         ],
       },
     ],

@@ -46,8 +46,8 @@ export type Marker = { id: string; at: string; approx?: boolean; title: string; 
 export const clips: Clip[] = [
   // Code
   {
-    id: 'food-del', track: 'code', title: 'Food delivery app', start: '2024-12', end: '2025-03',
-    summary: 'A MERN ordering platform: customer site, admin panel and an Express API with JWT login, cart, orders and Stripe checkout.',
+    id: 'food-del', track: 'code', title: 'Food delivery API', start: '2024-12', end: '2025-03',
+    summary: 'How I learned the MERN stack: GreatStack’s food delivery course. I later secured its Express API and added 22 tests.',
     media: { kind: 'terminal', title: 'backend/server.js · mounted routes', lines: [
       'POST /api/user/register      registerUser',
       'POST /api/user/login         loginUser',
